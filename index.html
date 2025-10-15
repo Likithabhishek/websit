@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Likith Abhishek Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 2em 0;
+        }
+        section {
+            background-color: #fff;
+            padding: 2em;
+            margin-bottom: 1em;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            background: #eee;
+            margin: 5px 0;
+            padding: 10px;
+            cursor: pointer;
+        }
+        /* Modal (Pop-up) styles for displaying images */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            padding-top: 50px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.9);
+        }
+        .modal-content {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 700px;
+        }
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .close:hover,
+        .close:focus {
+            color: #bbb;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 style="color: #1E90FF;">LIKITH ABHISHEK K</h1>
+
+            <h1 style="color: #1E90FF;">Aspiring Cloud and DevOps Engineer</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hi I am Likith Abhishek System Engineer with a passion for cloud computing and DevOps. My experience in maintaining IT infrastructure, managing databases, and implementing security measures has prepared me to transition into a cloud-focused role. I am proficient in basic AWS and Docker, and eager to apply my skills to build and manage scalable, secure, and reliable cloud-based systems.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <h3>System Engineer - Sri Chamundeswari Sugars Ltd.</h3>
+            <p>Nov 2024 - Present</p>
+            <ul>
+                <li>Managed SQL/MySQL databases, ensuring data integrity, backup, and availability for business operations.</li>
+                <li>Maintained and monitored IT infrastructure, including servers, OS, and user systems, to ensure minimal downtime.</li>
+                <li>Implemented security measures using firewall configurations and network protocols to protect systems from unauthorized access.</li>
+                <li>Conducted end-to-end manual testing of ERP modules (Inventory, Finance, HR, Procurement) to ensure functionality and accuracy before deployment.</li>
+            </ul>
+            
+            <h3>Web Developer- Intern - Anurva Advanced Techserve</h3>
+            <p>Aug 2023 - Sep 2023</p>
+            <ul>
+                <li>Developed a Restaurant Management System.</li>
+                <li>Created a web platform for food ordering and reservations.</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <h3>Realtime Smart Energy Meter</h3>
+            <p>Designed and developed an IoT-based system for real-time energy monitoring. The system implemented a **cloud-based dashboard** for users to track and analyze their energy usage, demonstrating skills in cloud data management and visualization.</p>
+            
+            <h3>FIFA-18 Player Management System</h3>
+            <p>Designed and implemented a FIFA-18 Player Management System, focusing on efficient player data storage and retrieval. This project involved developing a relational database and building RESTful APIs to facilitate seamless communication, showcasing backend and database management skills relevant to cloud applications.</p>
+            
+            <h3>ChatBot</h3>
+            <p>Created a chatbot using Python to assist customers with inquiries about a cafe, highlighting skills in automation and text-based interaction which are fundamental in cloud services and support.</p>
+        </section>
+
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <ul>
+                <li onclick="openModal('images/Screenshot from 2025-09-18 15-49-53.png')">Python Essentials 1, 2 - Cisco (click)</li>
+                <li onclick="openModal('images/Screenshot from 2025-09-18 16-00-28.png')">Cyber Security - Cisco (click)</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <p><strong>Programming languages:</strong> Python, HTML, CSS</p>
+            <p><strong>DevOps:</strong> Basic AWS, Docker</p>
+            <p><strong>Developer Tools:</strong> Git, VS Code, Jupyter</p>
+            <p><strong>Databases:</strong> SQL, MySQL</p>
+            <p><strong>Operating Systems:</strong> Windows, Linux</p>
+        </section>
+
+    </div>
+
+    <div id="imageModal" class="modal">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img class="modal-content" id="certImage">
+    </div>
+
+    <script>
+        function openModal(imageSrc) {
+            var modal = document.getElementById("imageModal");
+            var modalImg = document.getElementById("certImage");
+            modal.style.display = "block";
+            modalImg.src = imageSrc;
+        }
+
+        function closeModal() {
+            var modal = document.getElementById("imageModal");
+            modal.style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
